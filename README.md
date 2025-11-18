@@ -1,0 +1,1 @@
+# Yetgim-veri-tabani-sorgulama-main
